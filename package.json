@@ -1,5 +1,5 @@
 {
-  "name": "eosjs-ecc-native",
+  "name": "@waxio/eosjs-ecc-native",
   "version": "5.1.1",
   "description": "Elliptic curve cryptography functions",
   "keywords": "ECC, Private Key, Public Key, Signature, AES, Encryption, Decryption",
@@ -17,10 +17,7 @@
     "docs": "npm run documentation -- readme src/api_common.js --section \"Common API\" --shallow",
     "prepublishOnly": "npm run test && npm run docs"
   },
-  "repository": {
-    "type": "git",
-    "url": "git://github.com/porkchop/eosjs-ecc.git"
-  },
+  "homepage": "https://github.com/worldwide-asset-exchange/eosjs-ecc",
   "dependencies": {
     "bs58": "^4.0.1",
     "bytebuffer": "^5.0.1",
